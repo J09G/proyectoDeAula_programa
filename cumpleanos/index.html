@@ -12,7 +12,7 @@
 <body>
 
   <!-- ===== Controles (solo CSS) ===== -->
-  <input type="checkbox" id="abrir" class="oculto" onchange="document.getElementById('yt').src='https://www.youtube.com/embed/YZWm7AiDzX0?autoplay=1&loop=1&playlist=YZWm7AiDzX0&controls=0&enablejsapi=1&playsinline=1'">
+  <input type="checkbox" id="abrir" class="oculto" onchange="document.getElementById('musica').play()">
   <input type="checkbox" id="soplar" class="oculto">
 
   <div class="pagina">
@@ -148,10 +148,10 @@
       <p class="deseo">¡Que se cumplan todos tus deseos, mi reina! 🎉</p>
     </section>
 
-    <!-- ===== Música de fondo (YouTube) ===== -->
-    <iframe id="yt" class="yt" title="Música de fondo" allow="autoplay; encrypted-media"></iframe>
+    <!-- ===== Música de fondo ===== -->
+    <audio id="musica" src="musica/cancion.mp3" loop preload="auto"></audio>
     <button type="button" class="musica" aria-label="Pausar o reanudar la música"
-      onclick="this.classList.toggle('pausada');document.getElementById('yt').contentWindow.postMessage(JSON.stringify({event:'command',func:this.classList.contains('pausada')?'pauseVideo':'playVideo',args:[]}),'*')">🎵</button>
+      onclick="var a=document.getElementById('musica');a.paused?a.play():a.pause();this.classList.toggle('pausada',a.paused)">🎵</button>
 
     <footer class="pie">
       <p>Hecho con 💖 solo para ti</p>
