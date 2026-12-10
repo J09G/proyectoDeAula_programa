@@ -596,3 +596,30 @@ body {
 }
 .linea li:nth-child(even) .foto-linea { transform: rotate(1.5deg); }
 .foto-linea:hover { transform: rotate(0) scale(1.03); }
+
+/* Tarjeta final, a lo ancho */
+.tarjeta-final { grid-column: 1 / -1; height: 150px; }
+.tarjeta-final .frente { font-size: 3.4rem; }
+.tarjeta-final .atras {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 1.25rem;
+}
+
+/* Reproductor de música flotante */
+.musica {
+  position: fixed;
+  left: 50%;
+  bottom: 16px;
+  z-index: 40;
+  width: min(320px, 90vw);
+  height: 40px;
+  transform: translateX(-50%);
+  border-radius: 999px;
+  box-shadow: 0 10px 25px -10px rgba(0, 0, 0, .35);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .6s .8s;
+}
+#abrir:checked ~ .pagina .musica { opacity: .9; pointer-events: auto; }
+.pie { padding-bottom: 90px; }

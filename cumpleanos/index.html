@@ -12,7 +12,7 @@
 <body>
 
   <!-- ===== Controles (solo CSS) ===== -->
-  <input type="checkbox" id="abrir" class="oculto">
+  <input type="checkbox" id="abrir" class="oculto" onchange="document.getElementById('musica').play()">
   <input type="checkbox" id="soplar" class="oculto">
 
   <div class="pagina">
@@ -111,6 +111,7 @@
         <div class="tarjeta" tabindex="0"><div class="cara frente">04</div><div class="cara atras">Eres el amor de mi vida. ❤️</div></div>
         <div class="tarjeta" tabindex="0"><div class="cara frente">05</div><div class="cara atras">Me apoyas en todo.</div></div>
         <div class="tarjeta" tabindex="0"><div class="cara frente">06</div><div class="cara atras">No sé… pero no me imagino sin ti.</div></div>
+        <div class="tarjeta tarjeta-final" tabindex="0"><div class="cara frente">∞</div><div class="cara atras">Y así podría seguir toda la vida… porque tengo todas las razones del mundo para amarte. 💖</div></div>
       </div>
     </section>
 
@@ -146,6 +147,9 @@
       </div>
       <p class="deseo">¡Que se cumplan todos tus deseos, mi reina! 🎉</p>
     </section>
+
+    <!-- ===== Música (pon tu canción en musica/cancion.mp3) ===== -->
+    <audio id="musica" class="musica" src="musica/cancion.mp3" loop controls preload="auto"></audio>
 
     <footer class="pie">
       <p>Hecho con 💖 solo para ti</p>
