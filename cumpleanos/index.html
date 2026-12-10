@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feliz cumpleaños, mi amor 💖</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,600;1,500&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== Controles (solo CSS) ===== -->
+  <input type="checkbox" id="abrir" class="oculto">
+  <input type="radio" name="tema" id="tema-rosa" class="oculto" checked>
+  <input type="radio" name="tema" id="tema-noche" class="oculto">
+  <input type="radio" name="tema" id="tema-dorado" class="oculto">
+  <input type="checkbox" id="soplar" class="oculto">
+
+  <div class="pagina">
+
+    <!-- ===== Selector de estilo ===== -->
+    <nav class="temas" aria-label="Escoger estilo">
+      <label for="tema-rosa" title="Rosa romántico"><span class="punto rosa"></span></label>
+      <label for="tema-noche" title="Noche estrellada"><span class="punto noche"></span></label>
+      <label for="tema-dorado" title="Dorado elegante"><span class="punto dorado"></span></label>
+    </nav>
+
+    <!-- ===== Portada: el sobre ===== -->
+    <section class="sobre-pantalla">
+      <div class="sobre">
+        <div class="sobre-solapa"></div>
+        <div class="sobre-cuerpo">
+          <span class="sello">💌</span>
+        </div>
+      </div>
+      <p class="sobre-texto">Tengo algo para ti…</p>
+      <label for="abrir" class="boton">Ábrelo</label>
+    </section>
+
+    <!-- ===== Fondo animado ===== -->
+    <div class="corazones" aria-hidden="true">
+      <span>💗</span><span>💖</span><span>✨</span><span>💕</span><span>💗</span>
+      <span>🌸</span><span>💖</span><span>✨</span><span>💕</span><span>🌸</span>
+    </div>
+
+    <!-- ===== Hero ===== -->
+    <header class="hero">
+      <div class="globos" aria-hidden="true">
+        <span class="globo g1"></span><span class="globo g2"></span><span class="globo g3"></span>
+      </div>
+      <p class="pre">Hoy celebramos a la persona más especial</p>
+      <h1>Feliz cumpleaños</h1>
+      <h2 class="nombre">[Nombre]</h2>
+      <div class="foto-principal" style="--foto: url('fotos/principal.jpg')"></div>
+      <p class="fecha">10 · diciembre · 2026</p>
+      <a href="#carta" class="flecha" aria-label="Bajar">↓</a>
+    </header>
+
+    <!-- ===== Carta ===== -->
+    <section id="carta" class="seccion">
+      <h3 class="titulo">Una cartica para ti</h3>
+      <article class="carta">
+        <p>Mi amor,</p>
+        <p>
+          Hoy es tu día y quería regalarte algo hecho con mis propias manos (y unas cuantas
+          líneas de código 😅). Gracias por cada risa, cada abrazo y cada momento que
+          hace que mis días sean mejores.
+        </p>
+        <p>
+          Que este nuevo año te traiga todo lo que sueñas, porque te lo mereces todo.
+          Yo voy a estar aquí, a tu lado, para celebrarlo contigo.
+        </p>
+        <p class="firma">Te amo, <br><span>[Tu nombre]</span></p>
+      </article>
+    </section>
+
+    <!-- ===== Galería ===== -->
+    <section class="seccion">
+      <h3 class="titulo">Nuestros momentos</h3>
+      <div class="galeria">
+        <figure class="polaroid" style="--foto: url('fotos/1.jpg')"><div class="img"></div><figcaption>Nuestra primera foto</figcaption></figure>
+        <figure class="polaroid" style="--foto: url('fotos/2.jpg')"><div class="img"></div><figcaption>Ese día tan bacano</figcaption></figure>
+        <figure class="polaroid" style="--foto: url('fotos/3.jpg')"><div class="img"></div><figcaption>Tu sonrisa 💖</figcaption></figure>
+        <figure class="polaroid" style="--foto: url('fotos/4.jpg')"><div class="img"></div><figcaption>Nuestro viaje</figcaption></figure>
+        <figure class="polaroid" style="--foto: url('fotos/5.jpg')"><div class="img"></div><figcaption>Siempre juntos</figcaption></figure>
+        <figure class="polaroid" style="--foto: url('fotos/6.jpg')"><div class="img"></div><figcaption>Mi favorita</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- ===== Razones ===== -->
+    <section class="seccion">
+      <h3 class="titulo">Razones por las que te amo</h3>
+      <p class="pista">Toca cada tarjeta 👆</p>
+      <div class="razones">
+        <div class="tarjeta" tabindex="0"><div class="cara frente">01</div><div class="cara atras">Tu sonrisa, que me arregla cualquier día.</div></div>
+        <div class="tarjeta" tabindex="0"><div class="cara frente">02</div><div class="cara atras">Lo bonita que eres por dentro y por fuera.</div></div>
+        <div class="tarjeta" tabindex="0"><div class="cara frente">03</div><div class="cara atras">Cómo me apoyas en todo lo que hago.</div></div>
+        <div class="tarjeta" tabindex="0"><div class="cara frente">04</div><div class="cara atras">Tus abrazos, que son mi lugar favorito.</div></div>
+        <div class="tarjeta" tabindex="0"><div class="cara frente">05</div><div class="cara atras">Que contigo hasta lo simple es especial.</div></div>
+        <div class="tarjeta" tabindex="0"><div class="cara frente">06</div><div class="cara atras">Porque eres tú. Y con eso basta.</div></div>
+      </div>
+    </section>
+
+    <!-- ===== Historia ===== -->
+    <section class="seccion">
+      <h3 class="titulo">Nuestra historia</h3>
+      <ol class="linea">
+        <li><span class="cuando">[Fecha]</span><p>El día que nos conocimos.</p></li>
+        <li><span class="cuando">[Fecha]</span><p>Nuestra primera cita.</p></li>
+        <li><span class="cuando">[Fecha]</span><p>El día que te pedí que fueras mi novia.</p></li>
+        <li><span class="cuando">Hoy</span><p>Celebrando tu cumpleaños juntos 🎂</p></li>
+      </ol>
+    </section>
+
+    <!-- ===== Pastel ===== -->
+    <section class="seccion pastel-seccion">
+      <h3 class="titulo">Pide un deseo</h3>
+      <div class="pastel">
+        <div class="velas">
+          <span class="vela"><i class="llama"></i></span>
+          <span class="vela"><i class="llama"></i></span>
+          <span class="vela"><i class="llama"></i></span>
+        </div>
+        <div class="piso p3"></div>
+        <div class="piso p2"></div>
+        <div class="piso p1"></div>
+        <div class="plato"></div>
+      </div>
+      <label for="soplar" class="boton boton-soplar">Soplar las velas 🌬️</label>
+      <div class="confeti" aria-hidden="true">
+        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+      </div>
+      <p class="deseo">¡Que se cumplan todos tus deseos, mi amor! 🎉</p>
+    </section>
+
+    <footer class="pie">
+      <p>Hecho con 💖 solo para ti</p>
+    </footer>
+  </div>
+
+</body>
+</html>
